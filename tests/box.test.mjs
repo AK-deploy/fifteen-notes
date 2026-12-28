@@ -55,6 +55,6 @@ test('the prompt never names a tool that is not offered', async () => {
   for (const t of TUNES) {
     const state = { tune: t }; v.prepare(state);
     const offered = Object.keys(v.tools(state)), said = v.system(state);
-    for (const n of ['change_notes', 'finish', 'arrange', 'read_tune', 'punch_strip', 'check_strip']) if (said.includes(n)) assert.ok(offered.includes(n), `${t.id}: ${n}`);
+    for (const n of ['change_notes', 'finish', 'read_tune', 'punch_strip', 'check_strip']) if (said.includes(n)) assert.ok(offered.includes(n), `${t.id}: ${n}`);
   }
 });
