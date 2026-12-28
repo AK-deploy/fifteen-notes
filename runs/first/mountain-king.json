@@ -1,0 +1,94 @@
+{
+ "tune": "mountain-king",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "58921598e6ef4abeaf23c6d2134470f3",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 174.594,
+ "usage": {
+  "input": 3854,
+  "output": 6075,
+  "calls": 5,
+  "tools": 4
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 280,
+  "shift": -2,
+  "kept": 5,
+  "of": 26,
+  "share": 0.19230769230769232
+ },
+ "strip": {
+  "mmPerBeat": 16,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "E4"
+   },
+   {
+    "beat": 2,
+    "note": "E4"
+   },
+   {
+    "beat": 3,
+    "note": "E4"
+   },
+   {
+    "beat": 4,
+    "note": "E4"
+   },
+   {
+    "beat": 5,
+    "note": "D4"
+   },
+   {
+    "beat": 6,
+    "note": "D4"
+   },
+   {
+    "beat": 7,
+    "note": "D4"
+   },
+   {
+    "beat": 8,
+    "note": "D4"
+   },
+   {
+    "beat": 9,
+    "note": "C4"
+   },
+   {
+    "beat": 10,
+    "note": "C4"
+   },
+   {
+    "beat": 11,
+    "note": "C4"
+   },
+   {
+    "beat": 12,
+    "note": "C4"
+   },
+   {
+    "beat": 13,
+    "note": "B4"
+   },
+   {
+    "beat": 14,
+    "note": "B4"
+   },
+   {
+    "beat": 15,
+    "note": "B4"
+   },
+   {
+    "beat": 16,
+    "note": "B4"
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "tune": "jingle-bells",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "bf496bc0b32a4c3b99cbde48ecfdf886",
+ "stop": "finished",
+ "message": "C5",
+ "seconds": 255.653,
+ "usage": {
+  "input": 11366,
+  "output": 8505,
+  "calls": 9,
+  "tools": 9
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 152,
+  "shift": 0,
+  "kept": 4,
+  "of": 51,
+  "share": 0.0784313725490196
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "G4"
+   },
+   {
+    "beat": 2,
+    "note": "A4"
+   },
+   {
+    "beat": 3,
+    "note": "G4"
+   },
+   {
+    "beat": 4,
+    "note": "C5"
+   },
+   {
+    "beat": 5,
+    "note": "D5"
+   },
+   {
+    "beat": 6,
+    "note": "E5"
+   },
+   {
+    "beat": 7,
+    "note": "G4"
+   },
+   {
+    "beat": 8,
+    "note": "G4"
+   },
+   {
+    "beat": 9,
+    "note": "G4"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 11,
+    "note": "D5"
+   },
+   {
+    "beat": 12,
+    "note": "E5"
+   },
+   {
+    "beat": 13,
+    "note": "G4"
+   },
+   {
+    "beat": 14,
+    "note": "G4"
+   },
+   {
+    "beat": 15,
+    "note": "G4"
+   },
+   {
+    "beat": 16,
+    "note": "C5"
+   }
+  ]
+ }
+}

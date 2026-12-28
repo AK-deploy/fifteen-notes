@@ -30,7 +30,7 @@ function traceSide(t, run) {
   const chats = spans.filter((x) => x.op === 'gen_ai.chat'), tools = spans.filter((x) => x.op === 'gen_ai.execute_tool');
   const labels = [];
   let lastTool = -99, lastChat = -99;
-  for (const c of chats) if (at(c.start) - lastChat > 13) { labels.push({ mm: at(c.start), low: true, text: `${Math.round(c.end - c.start)} s` }); lastChat = at(c.start); }
+  for (const c of chats) if (at(c.start) - lastChat > 8.5) { labels.push({ mm: at(c.start), low: true, text: `${Math.round(c.end - c.start)} s` }); lastChat = at(c.start); }
   for (const c of chats) if (c.finish === 'length') labels.push({ mm: at(c.end), text: 'cut off', bad: true });
   for (const x of tools) { if (at(x.start) - lastTool < 11) continue; labels.push({ mm: at(x.start), text: WORDS[x.tool] || x.tool, bad: x.failed }); lastTool = at(x.start); }
   const tok = run.usage.input + run.usage.output;

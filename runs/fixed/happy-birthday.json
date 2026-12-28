@@ -1,0 +1,130 @@
+{
+ "tune": "happy-birthday",
+ "version": "fixed",
+ "model": "gemma4:e4b",
+ "traceId": "ff32ac8a340c47518856e7066b6e392a",
+ "stop": "finished",
+ "message": "Turn the crank slowly and listen carefully.",
+ "seconds": 4.036,
+ "usage": {
+  "input": 1202,
+  "output": 70,
+  "calls": 3,
+  "tools": 3
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 288,
+  "shift": 5,
+  "kept": 24,
+  "of": 25,
+  "share": 0.96
+ },
+ "strip": {
+  "mmPerBeat": 12,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G4"
+   },
+   {
+    "beat": 0.75,
+    "note": "G4"
+   },
+   {
+    "beat": 1,
+    "note": "G5"
+   },
+   {
+    "beat": 2,
+    "note": "G4"
+   },
+   {
+    "beat": 3,
+    "note": "C5"
+   },
+   {
+    "beat": 4,
+    "note": "B4"
+   },
+   {
+    "beat": 6,
+    "note": "G4"
+   },
+   {
+    "beat": 6.75,
+    "note": "G4"
+   },
+   {
+    "beat": 7,
+    "note": "A4"
+   },
+   {
+    "beat": 8,
+    "note": "G4"
+   },
+   {
+    "beat": 9,
+    "note": "D5"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 12,
+    "note": "G4"
+   },
+   {
+    "beat": 12.75,
+    "note": "G4"
+   },
+   {
+    "beat": 13,
+    "note": "G5"
+   },
+   {
+    "beat": 14,
+    "note": "E5"
+   },
+   {
+    "beat": 15,
+    "note": "C5"
+   },
+   {
+    "beat": 16,
+    "note": "B4"
+   },
+   {
+    "beat": 17,
+    "note": "A4"
+   },
+   {
+    "beat": 18,
+    "note": "F5"
+   },
+   {
+    "beat": 18.75,
+    "note": "F5"
+   },
+   {
+    "beat": 19,
+    "note": "E5"
+   },
+   {
+    "beat": 20,
+    "note": "C5"
+   },
+   {
+    "beat": 21,
+    "note": "D5"
+   },
+   {
+    "beat": 22,
+    "note": "C5"
+   }
+  ]
+ }
+}

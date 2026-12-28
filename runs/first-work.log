@@ -4,3 +4,6 @@ GOOD twinkle           kept 100%  problems  0  calls 7  in 11228  out 6273  138s
  --  happy-birthday    kept  76%  problems  0  calls 4  in 3246  out 3979  127s  finished  4c857e1e35b240339e0e00e4c8cc05ee
  --  fur-elise         kept   0%  problems  1  calls 2  in 1166  out 3581  139s  talked instead  aec42f1e90f5451083289956c477c829
  --  greensleeves      kept   0%  problems  1  calls 2  in 1291  out 3472  124s  talked instead  9d9fc994b8fe457aae51f7790467f6ee
+ --  jingle-bells      kept   8%  problems  0  calls 9  in 11366  out 8505  256s  finished  bf496bc0b32a4c3b99cbde48ecfdf886
+ --  mountain-king     kept  19%  problems  0  calls 5  in 3854  out 6075  175s  talked instead  58921598e6ef4abeaf23c6d2134470f3
+1 of 8 good
