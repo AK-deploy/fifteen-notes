@@ -1,0 +1,160 @@
+{
+ "tune": "twinkle",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "3962025f89d840769fe32e2d1a9c1beb",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 222.45,
+ "usage": {
+  "input": 7294,
+  "output": 8976,
+  "calls": 6,
+  "tools": 5
+ },
+ "grade": {
+  "good": false,
+  "playable": false,
+  "problems": [
+   "strip is 504 mm, the paper is 480 mm"
+  ],
+  "length": 504,
+  "shift": 0,
+  "kept": 11,
+  "of": 42,
+  "share": 0.2619047619047619
+ },
+ "strip": {
+  "mmPerBeat": 15,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "C4"
+   },
+   {
+    "beat": 2,
+    "note": "C4"
+   },
+   {
+    "beat": 3,
+    "note": "G4"
+   },
+   {
+    "beat": 4,
+    "note": "G4"
+   },
+   {
+    "beat": 5,
+    "note": "A4"
+   },
+   {
+    "beat": 6,
+    "note": "A4"
+   },
+   {
+    "beat": 7,
+    "note": "G4"
+   },
+   {
+    "beat": 8,
+    "note": "G4"
+   },
+   {
+    "beat": 9,
+    "note": "F4"
+   },
+   {
+    "beat": 10,
+    "note": "F4"
+   },
+   {
+    "beat": 11,
+    "note": "E4"
+   },
+   {
+    "beat": 12,
+    "note": "E4"
+   },
+   {
+    "beat": 13,
+    "note": "D4"
+   },
+   {
+    "beat": 14,
+    "note": "D4"
+   },
+   {
+    "beat": 15,
+    "note": "C4"
+   },
+   {
+    "beat": 16,
+    "note": "C4"
+   },
+   {
+    "beat": 17,
+    "note": "C4"
+   },
+   {
+    "beat": 18,
+    "note": "C4"
+   },
+   {
+    "beat": 19,
+    "note": "G4"
+   },
+   {
+    "beat": 20,
+    "note": "G4"
+   },
+   {
+    "beat": 21,
+    "note": "A4"
+   },
+   {
+    "beat": 22,
+    "note": "A4"
+   },
+   {
+    "beat": 23,
+    "note": "G4"
+   },
+   {
+    "beat": 24,
+    "note": "G4"
+   },
+   {
+    "beat": 25,
+    "note": "F4"
+   },
+   {
+    "beat": 26,
+    "note": "F4"
+   },
+   {
+    "beat": 27,
+    "note": "E4"
+   },
+   {
+    "beat": 28,
+    "note": "E4"
+   },
+   {
+    "beat": 29,
+    "note": "D4"
+   },
+   {
+    "beat": 30,
+    "note": "D4"
+   },
+   {
+    "beat": 31,
+    "note": "C4"
+   },
+   {
+    "beat": 32,
+    "note": "C4"
+   }
+  ]
+ }
+}
