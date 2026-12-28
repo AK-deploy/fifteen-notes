@@ -37,6 +37,7 @@ export function inspect(strip) {
   let end = 0;
   for (const h of [...strip.holes].sort((a, b) => a.beat - b.beat)) {
     const tooth = toothOf(h.note);
+    end = Math.max(end, h.beat * mm);
     if (tooth < 0) { problems.push({ kind: 'no-tooth', beat: h.beat, note: h.note, text: `beat ${h.beat}: ${h.note} is not on the box` }); continue; }
     const at = h.beat * mm;
     if (last.has(tooth)) {
@@ -45,7 +46,6 @@ export function inspect(strip) {
         problems.push({ kind: 'jam', beat: h.beat, note: h.note, text: `beat ${h.beat}: ${h.note} repeats after ${gap} mm, needs ${BOX.repeatMm} mm` });
     }
     last.set(tooth, at);
-    end = Math.max(end, at);
   }
   const length = round(BOX.leadMm + end + BOX.repeatMm);
   if (length > BOX.stripMm) problems.push({ kind: 'too-long', text: `strip is ${length} mm, the paper is ${BOX.stripMm} mm` });

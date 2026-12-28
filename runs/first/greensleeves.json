@@ -1,0 +1,31 @@
+{
+ "tune": "greensleeves",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "9d9fc994b8fe457aae51f7790467f6ee",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 124.068,
+ "usage": {
+  "input": 1291,
+  "output": 3472,
+  "calls": 2,
+  "tools": 1
+ },
+ "grade": {
+  "good": false,
+  "playable": false,
+  "problems": [
+   "no holes punched"
+  ],
+  "length": 24,
+  "shift": 0,
+  "kept": 0,
+  "of": 38,
+  "share": 0
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": []
+ }
+}

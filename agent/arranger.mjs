@@ -46,9 +46,10 @@ function runTool(tool, name, args, id) {
 export async function arrange({ version, tune, model, conversation, ask, onStep = () => {} }) {
   const openai = client();
   const state = { tune, strip: { mmPerBeat: 8, holes: [] }, done: false, message: '' };
+  version.prepare?.(state);
   const tools = version.tools(state);
   const defs = Object.entries(tools).map(([name, t]) => ({ type: 'function', function: { name, description: t.description, parameters: t.parameters } }));
-  const request = ask || `Put "${tune.title}" on the box.`;
+  const request = ask || version.ask?.(tune, state) || `Put "${tune.title}" on the box.`;
   const usage = { input: 0, output: 0, calls: 0, tools: 0 };
   Sentry.setConversationId(conversation);
 

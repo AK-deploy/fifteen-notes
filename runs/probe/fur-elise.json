@@ -1,0 +1,12 @@
+{
+ "tune": "fur-elise",
+ "version": "fixed",
+ "model": "gemma-4-26b-a4b-it",
+ "stop": "error: 503 [{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}]",
+ "usage": {},
+ "grade": {
+  "good": false,
+  "share": 0,
+  "problems": []
+ }
+}

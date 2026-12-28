@@ -1,0 +1,31 @@
+{
+ "tune": "fur-elise",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "aec42f1e90f5451083289956c477c829",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 139.388,
+ "usage": {
+  "input": 1166,
+  "output": 3581,
+  "calls": 2,
+  "tools": 1
+ },
+ "grade": {
+  "good": false,
+  "playable": false,
+  "problems": [
+   "no holes punched"
+  ],
+  "length": 24,
+  "shift": 0,
+  "kept": 0,
+  "of": 27,
+  "share": 0
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": []
+ }
+}

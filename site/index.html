@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fifteen Notes</title>
+<meta name="description">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%231c6b57'/><rect y='7' width='32' height='18' fill='%23f6ecd2'/><circle cx='8' cy='13' r='2.4' fill='%231c6b57'/><circle cx='16' cy='19' r='2.4' fill='%231c6b57'/><circle cx='24' cy='13' r='2.4' fill='%231c6b57'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <header><h1>Fifteen Notes</h1><p><a href="https://github.com/AK-deploy/fifteen-notes">Code</a></p></header>
+  <section class="bench"><canvas id="view" aria-label="A punched card strip running through a hand-cranked music box. Drag it to pull the paper through."></canvas></section>
+  <section class="controls">
+    <div id="say" aria-live="polite"></div>
+    <div class="row">
+      <div class="switch" role="group" aria-label="Which strip"><button id="side-tune">The tune</button><button id="side-trace">Its trace</button></div>
+      <button id="crank">Crank</button>
+      <div class="switch" role="group" aria-label="Which version"><button id="take-first">First try</button><button id="take-fixed">Fixed</button></div>
+    </div>
+    <div class="row tunes" id="tunes"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="box.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

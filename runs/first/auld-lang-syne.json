@@ -1,0 +1,31 @@
+{
+ "tune": "auld-lang-syne",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "54ecb6c0825042c3ac8d5744dd4d727a",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 80.519,
+ "usage": {
+  "input": 1157,
+  "output": 3685,
+  "calls": 2,
+  "tools": 1
+ },
+ "grade": {
+  "good": false,
+  "playable": false,
+  "problems": [
+   "no holes punched"
+  ],
+  "length": 24,
+  "shift": 0,
+  "kept": 0,
+  "of": 28,
+  "share": 0
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": []
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "tune": "ode-to-joy",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "cf0833f9c82f4c93adb3fb0c79e2abff",
+ "stop": "finished",
+ "message": "C4",
+ "seconds": 156.381,
+ "usage": {
+  "input": 2775,
+  "output": 3151,
+  "calls": 4,
+  "tools": 4
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 136,
+  "shift": 2,
+  "kept": 3,
+  "of": 30,
+  "share": 0.1
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "C4"
+   },
+   {
+    "beat": 2,
+    "note": "D4"
+   },
+   {
+    "beat": 3,
+    "note": "E4"
+   },
+   {
+    "beat": 4,
+    "note": "G4"
+   },
+   {
+    "beat": 5,
+    "note": "A4"
+   },
+   {
+    "beat": 6,
+    "note": "F4"
+   },
+   {
+    "beat": 7,
+    "note": "E4"
+   },
+   {
+    "beat": 8,
+    "note": "D4"
+   },
+   {
+    "beat": 9,
+    "note": "C4"
+   },
+   {
+    "beat": 10,
+    "note": "B4"
+   },
+   {
+    "beat": 11,
+    "note": "D4"
+   },
+   {
+    "beat": 12,
+    "note": "E5"
+   },
+   {
+    "beat": 13,
+    "note": "D4"
+   },
+   {
+    "beat": 14,
+    "note": "C4"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Mono:wght@400;500&display=swap');
+:root{--mat:#1c6b57;--mat2:#185e4c;--line:#3c8a74;--card:#f6ecd2;--ink:#2b2620;--red:#d9442f;--steel:#c9cdd0;--steel2:#8d959b;--yellow:#f2c230}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--mat);color:var(--card);font-family:'DM Mono',ui-monospace,monospace;overflow-x:hidden;
+ background-image:linear-gradient(var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px),linear-gradient(rgba(60,138,116,.45) 1px,transparent 1px),linear-gradient(90deg,rgba(60,138,116,.45) 1px,transparent 1px);
+ background-size:160px 160px,160px 160px,32px 32px,32px 32px}
+.stage{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;gap:18px;padding:26px 0 30px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:0 34px;flex-wrap:wrap}
+h1{font:400 clamp(30px,4.4vw,58px)/1 'Bowlby One',system-ui;margin:0;letter-spacing:-.01em}
+header p{margin:0;font-size:16px}
+header a{color:var(--card);text-underline-offset:4px}
+.bench{position:relative;display:flex;flex-direction:column;justify-content:center}
+#view{width:100%;height:auto;display:block;touch-action:none;cursor:grab}
+#view:active{cursor:grabbing}
+.controls{display:flex;flex-direction:column;align-items:center;gap:16px;padding:0 20px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+button{font:500 16px 'DM Mono',monospace;color:var(--ink);background:var(--card);border:0;border-radius:3px;padding:11px 16px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.35)}
+button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+button[aria-pressed=true]{background:var(--yellow)}
+button:disabled{opacity:.45;cursor:default}
+.switch{display:flex;border-radius:4px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.switch button{border-radius:0;box-shadow:none}
+#crank{background:var(--red);color:#fff;font:400 22px 'Bowlby One',system-ui;padding:14px 34px}
+.tunes button{font-size:14px;padding:8px 12px}
+#say{height:1.5em;font-size:17px;text-align:center}
+@media(max-width:640px){header{padding:0 18px}.stage{padding-top:18px}#say{font-size:14px;height:3em}}
+@media print{body{background:#fff}.stage{display:none}#print{display:block!important}}
+#print{display:none}

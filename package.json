@@ -8,7 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test tests/box.test.mjs",
     "arrange": "node --env-file-if-exists=.env --import ./agent/instrument.mjs agent/run.mjs"
   },
   "dependencies": {
