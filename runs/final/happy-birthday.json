@@ -1,0 +1,130 @@
+{
+ "tune": "happy-birthday",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "b46471b5a82640fab101de919646c9e1",
+ "stop": "finished",
+ "message": "Happy Birthday!",
+ "seconds": 0.626,
+ "usage": {
+  "input": 145,
+  "output": 19,
+  "calls": 1,
+  "tools": 1
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 288,
+  "shift": 5,
+  "kept": 25,
+  "of": 25,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 12,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G4"
+   },
+   {
+    "beat": 0.75,
+    "note": "G4"
+   },
+   {
+    "beat": 1,
+    "note": "A4"
+   },
+   {
+    "beat": 2,
+    "note": "G4"
+   },
+   {
+    "beat": 3,
+    "note": "C5"
+   },
+   {
+    "beat": 4,
+    "note": "B4"
+   },
+   {
+    "beat": 6,
+    "note": "G4"
+   },
+   {
+    "beat": 6.75,
+    "note": "G4"
+   },
+   {
+    "beat": 7,
+    "note": "A4"
+   },
+   {
+    "beat": 8,
+    "note": "G4"
+   },
+   {
+    "beat": 9,
+    "note": "D5"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 12,
+    "note": "G4"
+   },
+   {
+    "beat": 12.75,
+    "note": "G4"
+   },
+   {
+    "beat": 13,
+    "note": "G5"
+   },
+   {
+    "beat": 14,
+    "note": "E5"
+   },
+   {
+    "beat": 15,
+    "note": "C5"
+   },
+   {
+    "beat": 16,
+    "note": "B4"
+   },
+   {
+    "beat": 17,
+    "note": "A4"
+   },
+   {
+    "beat": 18,
+    "note": "F5"
+   },
+   {
+    "beat": 18.75,
+    "note": "F5"
+   },
+   {
+    "beat": 19,
+    "note": "E5"
+   },
+   {
+    "beat": 20,
+    "note": "C5"
+   },
+   {
+    "beat": 21,
+    "note": "D5"
+   },
+   {
+    "beat": 22,
+    "note": "C5"
+   }
+  ]
+ }
+}

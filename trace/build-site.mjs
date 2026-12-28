@@ -35,13 +35,13 @@ function traceSide(t, run) {
   for (const x of tools) { if (at(x.start) - lastTool < 11) continue; labels.push({ mm: at(x.start), text: WORDS[x.tool] || x.tool, bad: x.failed }); lastTool = at(x.start); }
   const tok = run.usage.input + run.usage.output;
   return { grid: 10, length: Math.max(60, s.mm + 24), title: `${t.title}: trace`, holes: s.holes.map((h) => ({ mm: h.mm, tooth: toothOf(h.note), id: h.span })), labels,
-    waits: chats.map((c) => ({ from: at(c.start) + 7, to: at(c.end) })), say: `${Math.round(root.end - root.start)} s, ${n(tok)} tokens${run.stop === 'finished' ? '' : ', never finished'}` };
+    waits: chats.map((c) => ({ from: at(c.start) + 7, to: at(c.end) })), say: `${Math.round(root.end - root.start)} s, ${n(tok)} tokens${run.stop === 'finished' ? '' : ', nothing handed over'}` };
 }
 const tunes = [];
 for (const t of TUNES) {
   const takes = {};
-  for (const v of ['first', 'fixed']) { const run = read(`runs/${v}/${t.id}.json`); if (!run?.strip) continue; const trace = traceSide(t, run); if (!trace) { console.log('no trace yet', v, t.id); continue; } takes[v] = { tune: tuneSide(t, run), trace }; }
-  if (takes.fixed || takes.first) tunes.push({ id: t.id, title: t.title, bpm: t.bpm, takes });
+  for (const v of ['first', 'final']) { const run = read(`runs/${v}/${t.id}.json`); if (!run?.strip) continue; const trace = traceSide(t, run); if (!trace) { console.log('no trace yet', v, t.id); continue; } takes[v] = { tune: tuneSide(t, run), trace }; }
+  if (takes.final || takes.first) tunes.push({ id: t.id, title: t.title, bpm: t.bpm, takes });
 }
 writeFileSync('site/data.js', `window.DATA = ${JSON.stringify({ tunes })};\n`);
 console.log(tunes.map((t) => `${t.id}: ${Object.keys(t.takes)}`).join('\n'));

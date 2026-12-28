@@ -1,0 +1,158 @@
+{
+ "tune": "minuet-in-g",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "7cf2718f927c4025a1398ca922a01c94",
+ "stop": "finished",
+ "message": "Turn the crank slowly.",
+ "seconds": 0.889,
+ "usage": {
+  "input": 147,
+  "output": 21,
+  "calls": 1,
+  "tools": 1
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 192,
+  "shift": 5,
+  "kept": 32,
+  "of": 32,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G5"
+   },
+   {
+    "beat": 1,
+    "note": "C5"
+   },
+   {
+    "beat": 1.5,
+    "note": "D5"
+   },
+   {
+    "beat": 2,
+    "note": "E5"
+   },
+   {
+    "beat": 2.5,
+    "note": "F5"
+   },
+   {
+    "beat": 3,
+    "note": "G5"
+   },
+   {
+    "beat": 4,
+    "note": "C5"
+   },
+   {
+    "beat": 5,
+    "note": "C5"
+   },
+   {
+    "beat": 6,
+    "note": "A5"
+   },
+   {
+    "beat": 7,
+    "note": "F5"
+   },
+   {
+    "beat": 7.5,
+    "note": "G5"
+   },
+   {
+    "beat": 8,
+    "note": "A5"
+   },
+   {
+    "beat": 8.5,
+    "note": "B5"
+   },
+   {
+    "beat": 9,
+    "note": "C6"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 11,
+    "note": "C5"
+   },
+   {
+    "beat": 12,
+    "note": "F5"
+   },
+   {
+    "beat": 13,
+    "note": "G5"
+   },
+   {
+    "beat": 13.5,
+    "note": "F5"
+   },
+   {
+    "beat": 14,
+    "note": "E5"
+   },
+   {
+    "beat": 14.5,
+    "note": "D5"
+   },
+   {
+    "beat": 15,
+    "note": "E5"
+   },
+   {
+    "beat": 16,
+    "note": "F5"
+   },
+   {
+    "beat": 16.5,
+    "note": "E5"
+   },
+   {
+    "beat": 17,
+    "note": "D5"
+   },
+   {
+    "beat": 17.5,
+    "note": "C5"
+   },
+   {
+    "beat": 18,
+    "note": "B4"
+   },
+   {
+    "beat": 19,
+    "note": "C5"
+   },
+   {
+    "beat": 19.5,
+    "note": "D5"
+   },
+   {
+    "beat": 20,
+    "note": "E5"
+   },
+   {
+    "beat": 20.5,
+    "note": "C5"
+   },
+   {
+    "beat": 21,
+    "note": "D5"
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 (() => {
   const { NOTES, LEAD, draw, pluck, audio } = window.Box, DATA = window.DATA;
   const $ = (id) => document.getElementById(id), view = $('view'), g = view.getContext('2d');
-  const s = { tune: DATA.tunes[0].id, side: 'tune', take: DATA.tunes[0].takes.fixed ? 'fixed' : 'first', pos: -6, run: false, turn: 0.6 };
+  const s = { tune: DATA.tunes[0].id, side: 'tune', take: DATA.tunes[0].takes.final ? 'final' : 'first', pos: -3, run: false, turn: 0.6 };
   const rings = new Map(); let W = 0, H = 0, last = 0, drag = null, scale = 8;
 
   const tune = () => DATA.tunes.find((t) => t.id === s.tune);
@@ -26,20 +26,20 @@
     requestAnimationFrame(frame);
   }
   function stop() { s.run = false; paint(); }
-  function start() { audio(); if (s.pos >= strip().length - 1) s.pos = -6; s.run = true; paint(); }
+  function start() { audio(); if (s.pos >= strip().length - 1) s.pos = -3; s.run = true; paint(); }
   function paint() {
     $('crank').textContent = s.run ? 'Stop' : 'Crank';
     for (const k of ['tune', 'trace']) $('side-' + k).setAttribute('aria-pressed', s.side === k);
-    for (const k of ['first', 'fixed']) $('take-' + k).setAttribute('aria-pressed', s.take === k);
+    for (const k of ['first', 'final']) $('take-' + k).setAttribute('aria-pressed', s.take === k);
     for (const b of $('tunes').children) b.setAttribute('aria-pressed', b.dataset.id === s.tune);
-    for (const k of ['first', 'fixed']) $('take-' + k).disabled = !tune().takes[k];
+    for (const k of ['first', 'final']) $('take-' + k).disabled = !tune().takes[k];
     $('say').textContent = strip().say;
   }
-  function set(patch) { const was = s.run; Object.assign(s, patch, { pos: -6 }); if (!tune().takes[s.take]) s.take = Object.keys(tune().takes)[0]; paint(); if (was) start(); }
+  function set(patch) { const was = s.run; Object.assign(s, patch, { pos: -3 }); if (!tune().takes[s.take]) s.take = Object.keys(tune().takes)[0]; paint(); if (was) start(); }
 
   for (const t of DATA.tunes) { const b = document.createElement('button'); b.textContent = t.title; b.dataset.id = t.id; b.onclick = () => set({ tune: t.id }); $('tunes').append(b); }
   $('side-tune').onclick = () => set({ side: 'tune' }); $('side-trace').onclick = () => set({ side: 'trace' });
-  $('take-first').onclick = () => set({ take: 'first' }); $('take-fixed').onclick = () => set({ take: 'fixed' });
+  $('take-first').onclick = () => set({ take: 'first' }); $('take-final').onclick = () => set({ take: 'final' });
   $('crank').onclick = () => (s.run ? stop() : start());
   addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target.tagName !== 'BUTTON') { e.preventDefault(); $('crank').click(); } });
   view.addEventListener('pointerdown', (e) => { audio(); drag = e.clientX; stop(); view.setPointerCapture(e.pointerId); });

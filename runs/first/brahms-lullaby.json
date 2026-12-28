@@ -1,0 +1,90 @@
+{
+ "tune": "brahms-lullaby",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "a2fbe753352040739b05faf822ca3557",
+ "stop": "finished",
+ "message": "G4",
+ "seconds": 40.604,
+ "usage": {
+  "input": 1723,
+  "output": 1474,
+  "calls": 3,
+  "tools": 3
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 144,
+  "shift": 2,
+  "kept": 5,
+  "of": 51,
+  "share": 0.09803921568627451
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "G4"
+   },
+   {
+    "beat": 2,
+    "note": "A4"
+   },
+   {
+    "beat": 3,
+    "note": "B4"
+   },
+   {
+    "beat": 4,
+    "note": "C5"
+   },
+   {
+    "beat": 5,
+    "note": "B4"
+   },
+   {
+    "beat": 6,
+    "note": "A4"
+   },
+   {
+    "beat": 7,
+    "note": "G4"
+   },
+   {
+    "beat": 8,
+    "note": "F4"
+   },
+   {
+    "beat": 9,
+    "note": "E4"
+   },
+   {
+    "beat": 10,
+    "note": "D4"
+   },
+   {
+    "beat": 11,
+    "note": "C4"
+   },
+   {
+    "beat": 12,
+    "note": "D4"
+   },
+   {
+    "beat": 13,
+    "note": "E4"
+   },
+   {
+    "beat": 14,
+    "note": "F4"
+   },
+   {
+    "beat": 15,
+    "note": "G4"
+   }
+  ]
+ }
+}
