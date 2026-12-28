@@ -33,7 +33,7 @@ The compiler is [`trace/strip.mjs`](trace/strip.mjs). It reads spans exported fr
 
 What each round showed:
 
-1. **first**: it punched tunes from memory without reading them, and ran out of its 4,096 tokens in mid-thought. Every tool span said `ok`.
+1. **first**: it punched tunes from memory without reading them, and ran out of its 4,096 tokens in mid-thought. Every tool span said `ok`. 7 of the 16 runs punched before reading, and none of the 7 passed.
 2. **fixed**: code picks key and spacing, `finish` refuses a strip that jams, hidden thinking is off. But on tunes that already fitted, it moved good notes.
 3. **fixed-again**: with nothing to fix, only `finish` is offered. Worse: the prompt still named the tool I had taken away, so the agent kept calling it.
 4. **final**: the prompt only names tools that are offered.
