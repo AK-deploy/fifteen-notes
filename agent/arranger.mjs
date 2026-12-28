@@ -67,7 +67,7 @@ export async function arrange({ version, tune, model, conversation, ask, onStep 
     },
   }, async (span) => {
     const started = Date.now();
-    const messages = [{ role: 'system', content: version.system }, { role: 'user', content: request }];
+    const messages = [{ role: 'system', content: typeof version.system === 'function' ? version.system(state) : version.system }, { role: 'user', content: request }];
     let stop = 'step limit';
     for (let step = 0; step < version.maxSteps; step++) {
       const reply = await openai.chat.completions.create({ model, messages, tools: defs, temperature: 0.3, ...(version.request || {}) });
@@ -85,6 +85,7 @@ export async function arrange({ version, tune, model, conversation, ask, onStep 
       if (state.done) { stop = 'finished'; break; }
     }
     const g = grade(tune, state.strip);
+    g.good = g.good && state.done; // a strip nobody handed over does not count
     span.setAttributes({
       'music.good': g.good, 'music.playable': g.playable, 'music.kept': g.share, 'music.problems': g.problems.length, 'music.stop': stop,
       'gen_ai.output.messages': JSON.stringify([{ role: 'assistant', parts: [{ type: 'text', content: state.message || stop }] }]),

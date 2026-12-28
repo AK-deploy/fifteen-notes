@@ -1,0 +1,182 @@
+{
+ "tune": "greensleeves",
+ "version": "fixed-again",
+ "model": "gemma4:e4b",
+ "traceId": "04ea0d53f99b43a38322e9b06603a2da",
+ "stop": "finished",
+ "message": "Greensleeves",
+ "seconds": 3.172,
+ "usage": {
+  "input": 1040,
+  "output": 99,
+  "calls": 2,
+  "tools": 2
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 392,
+  "shift": 0,
+  "kept": 33,
+  "of": 38,
+  "share": 0.868421052631579
+ },
+ "strip": {
+  "mmPerBeat": 16,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "A4"
+   },
+   {
+    "beat": 0.5,
+    "note": "C5"
+   },
+   {
+    "beat": 1.5,
+    "note": "D5"
+   },
+   {
+    "beat": 2,
+    "note": "E5"
+   },
+   {
+    "beat": 2.75,
+    "note": "F5"
+   },
+   {
+    "beat": 3,
+    "note": "E5"
+   },
+   {
+    "beat": 3.5,
+    "note": "D5"
+   },
+   {
+    "beat": 4.5,
+    "note": "B4"
+   },
+   {
+    "beat": 5,
+    "note": "G4"
+   },
+   {
+    "beat": 5.75,
+    "note": "A4"
+   },
+   {
+    "beat": 6,
+    "note": "B4"
+   },
+   {
+    "beat": 6.5,
+    "note": "C5"
+   },
+   {
+    "beat": 7.5,
+    "note": "A4"
+   },
+   {
+    "beat": 8,
+    "note": "A4"
+   },
+   {
+    "beat": 8.75,
+    "note": "G4"
+   },
+   {
+    "beat": 9,
+    "note": "A4"
+   },
+   {
+    "beat": 9.5,
+    "note": "B4"
+   },
+   {
+    "beat": 10.5,
+    "note": "G4"
+   },
+   {
+    "beat": 11,
+    "note": "E4"
+   },
+   {
+    "beat": 12,
+    "note": "A4"
+   },
+   {
+    "beat": 12.5,
+    "note": "C5"
+   },
+   {
+    "beat": 13.5,
+    "note": "D5"
+   },
+   {
+    "beat": 14,
+    "note": "E5"
+   },
+   {
+    "beat": 14.75,
+    "note": "F5"
+   },
+   {
+    "beat": 15,
+    "note": "E5"
+   },
+   {
+    "beat": 15.5,
+    "note": "D5"
+   },
+   {
+    "beat": 16.5,
+    "note": "B4"
+   },
+   {
+    "beat": 17,
+    "note": "G4"
+   },
+   {
+    "beat": 17.75,
+    "note": "A4"
+   },
+   {
+    "beat": 18,
+    "note": "B4"
+   },
+   {
+    "beat": 18.5,
+    "note": "C5"
+   },
+   {
+    "beat": 19.25,
+    "note": "B4"
+   },
+   {
+    "beat": 19.5,
+    "note": "A4"
+   },
+   {
+    "beat": 20,
+    "note": "G4"
+   },
+   {
+    "beat": 20.75,
+    "note": "F4"
+   },
+   {
+    "beat": 21,
+    "note": "G4"
+   },
+   {
+    "beat": 21.5,
+    "note": "A4"
+   },
+   {
+    "beat": 23,
+    "note": "A4"
+   }
+  ]
+ }
+}

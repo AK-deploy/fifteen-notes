@@ -1,0 +1,178 @@
+{
+ "tune": "korobeiniki",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "ce6c9bdd463149598afe9cbf63441cbb",
+ "stop": "finished",
+ "message": "Turn the crank slowly.",
+ "seconds": 1.321,
+ "usage": {
+  "input": 147,
+  "output": 21,
+  "calls": 1,
+  "tools": 1
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 264,
+  "shift": 0,
+  "kept": 37,
+  "of": 37,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "E5"
+   },
+   {
+    "beat": 1,
+    "note": "B5"
+   },
+   {
+    "beat": 1.5,
+    "note": "C6"
+   },
+   {
+    "beat": 2,
+    "note": "D5"
+   },
+   {
+    "beat": 3,
+    "note": "C6"
+   },
+   {
+    "beat": 3.5,
+    "note": "B5"
+   },
+   {
+    "beat": 4,
+    "note": "A5"
+   },
+   {
+    "beat": 5,
+    "note": "A5"
+   },
+   {
+    "beat": 5.5,
+    "note": "C6"
+   },
+   {
+    "beat": 6,
+    "note": "E5"
+   },
+   {
+    "beat": 7,
+    "note": "D5"
+   },
+   {
+    "beat": 7.5,
+    "note": "C6"
+   },
+   {
+    "beat": 8,
+    "note": "B5"
+   },
+   {
+    "beat": 9.5,
+    "note": "C6"
+   },
+   {
+    "beat": 10,
+    "note": "D5"
+   },
+   {
+    "beat": 11,
+    "note": "E5"
+   },
+   {
+    "beat": 12,
+    "note": "C6"
+   },
+   {
+    "beat": 13,
+    "note": "A5"
+   },
+   {
+    "beat": 14,
+    "note": "A5"
+   },
+   {
+    "beat": 16.5,
+    "note": "D5"
+   },
+   {
+    "beat": 17.5,
+    "note": "F5"
+   },
+   {
+    "beat": 18,
+    "note": "A5"
+   },
+   {
+    "beat": 19,
+    "note": "G5"
+   },
+   {
+    "beat": 19.5,
+    "note": "F5"
+   },
+   {
+    "beat": 20,
+    "note": "E5"
+   },
+   {
+    "beat": 21.5,
+    "note": "C6"
+   },
+   {
+    "beat": 22,
+    "note": "E5"
+   },
+   {
+    "beat": 23,
+    "note": "D5"
+   },
+   {
+    "beat": 23.5,
+    "note": "C6"
+   },
+   {
+    "beat": 24,
+    "note": "B5"
+   },
+   {
+    "beat": 25,
+    "note": "B5"
+   },
+   {
+    "beat": 25.5,
+    "note": "C6"
+   },
+   {
+    "beat": 26,
+    "note": "D5"
+   },
+   {
+    "beat": 27,
+    "note": "E5"
+   },
+   {
+    "beat": 28,
+    "note": "C6"
+   },
+   {
+    "beat": 29,
+    "note": "A5"
+   },
+   {
+    "beat": 30,
+    "note": "A5"
+   }
+  ]
+ }
+}

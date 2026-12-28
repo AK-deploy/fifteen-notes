@@ -1,0 +1,138 @@
+{
+ "tune": "fur-elise",
+ "version": "fixed-again",
+ "model": "gemma4:e4b",
+ "traceId": "da0f2adeae57473e803b41d70aeabcf4",
+ "stop": "finished",
+ "message": "Play Für Elise!",
+ "seconds": 3.978,
+ "usage": {
+  "input": 1753,
+  "output": 124,
+  "calls": 3,
+  "tools": 3
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 152,
+  "shift": 0,
+  "kept": 22,
+  "of": 27,
+  "share": 0.8148148148148148
+ },
+ "strip": {
+  "mmPerBeat": 16,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "E5"
+   },
+   {
+    "beat": 0.25,
+    "note": "D5"
+   },
+   {
+    "beat": 0.5,
+    "note": "E5"
+   },
+   {
+    "beat": 0.75,
+    "note": "D5"
+   },
+   {
+    "beat": 1,
+    "note": "E5"
+   },
+   {
+    "beat": 1.25,
+    "note": "B5"
+   },
+   {
+    "beat": 1.5,
+    "note": "D5"
+   },
+   {
+    "beat": 1.75,
+    "note": "C6"
+   },
+   {
+    "beat": 2,
+    "note": "A5"
+   },
+   {
+    "beat": 2.75,
+    "note": "C5"
+   },
+   {
+    "beat": 3,
+    "note": "E5"
+   },
+   {
+    "beat": 3.25,
+    "note": "A5"
+   },
+   {
+    "beat": 3.5,
+    "note": "B5"
+   },
+   {
+    "beat": 4.25,
+    "note": "E5"
+   },
+   {
+    "beat": 4.5,
+    "note": "G5"
+   },
+   {
+    "beat": 4.75,
+    "note": "B5"
+   },
+   {
+    "beat": 5,
+    "note": "C6"
+   },
+   {
+    "beat": 5.75,
+    "note": "E5"
+   },
+   {
+    "beat": 6,
+    "note": "E4"
+   },
+   {
+    "beat": 6.25,
+    "note": "D5"
+   },
+   {
+    "beat": 6.5,
+    "note": "E5"
+   },
+   {
+    "beat": 6.75,
+    "note": "D5"
+   },
+   {
+    "beat": 7,
+    "note": "E5"
+   },
+   {
+    "beat": 7.25,
+    "note": "B5"
+   },
+   {
+    "beat": 7.5,
+    "note": "D5"
+   },
+   {
+    "beat": 7.75,
+    "note": "C6"
+   },
+   {
+    "beat": 8,
+    "note": "A5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "tune": "mountain-king",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "37e6da39c31345529363cdc77cbc1686",
+ "stop": "finished",
+ "message": "Turn the crank slowly and deliberately.",
+ "seconds": 14.655,
+ "usage": {
+  "input": 898,
+  "output": 70,
+  "calls": 2,
+  "tools": 2
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 136,
+  "shift": -2,
+  "kept": 23,
+  "of": 26,
+  "share": 0.8846153846153846
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "A4"
+   },
+   {
+    "beat": 0.5,
+    "note": "B4"
+   },
+   {
+    "beat": 1,
+    "note": "C4"
+   },
+   {
+    "beat": 1.5,
+    "note": "D4"
+   },
+   {
+    "beat": 2,
+    "note": "E4"
+   },
+   {
+    "beat": 2.5,
+    "note": "C4"
+   },
+   {
+    "beat": 3,
+    "note": "E4"
+   },
+   {
+    "beat": 4,
+    "note": "D4"
+   },
+   {
+    "beat": 4.5,
+    "note": "B4"
+   },
+   {
+    "beat": 5,
+    "note": "D4"
+   },
+   {
+    "beat": 6,
+    "note": "D4"
+   },
+   {
+    "beat": 6.5,
+    "note": "A4"
+   },
+   {
+    "beat": 7,
+    "note": "D4"
+   },
+   {
+    "beat": 8,
+    "note": "A4"
+   },
+   {
+    "beat": 8.5,
+    "note": "B4"
+   },
+   {
+    "beat": 9,
+    "note": "C4"
+   },
+   {
+    "beat": 9.5,
+    "note": "D4"
+   },
+   {
+    "beat": 10,
+    "note": "E4"
+   },
+   {
+    "beat": 10.5,
+    "note": "C4"
+   },
+   {
+    "beat": 11,
+    "note": "E4"
+   },
+   {
+    "beat": 11.5,
+    "note": "A4"
+   },
+   {
+    "beat": 12,
+    "note": "G4"
+   },
+   {
+    "beat": 12.5,
+    "note": "E4"
+   },
+   {
+    "beat": 13,
+    "note": "C4"
+   },
+   {
+    "beat": 13.5,
+    "note": "E4"
+   },
+   {
+    "beat": 14,
+    "note": "G4"
+   }
+  ]
+ }
+}

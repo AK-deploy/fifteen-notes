@@ -1,0 +1,142 @@
+{
+ "tune": "auld-lang-syne",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "e0a98b5ed6044e6bac38346518b891c2",
+ "stop": "finished",
+ "message": "Play Auld Lang Syne!",
+ "seconds": 3.468,
+ "usage": {
+  "input": 874,
+  "output": 70,
+  "calls": 2,
+  "tools": 2
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 198,
+  "shift": 0,
+  "kept": 28,
+  "of": 28,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 6,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "C4"
+   },
+   {
+    "beat": 1,
+    "note": "F4"
+   },
+   {
+    "beat": 2.5,
+    "note": "F4"
+   },
+   {
+    "beat": 3,
+    "note": "F5"
+   },
+   {
+    "beat": 4,
+    "note": "A4"
+   },
+   {
+    "beat": 5,
+    "note": "G4"
+   },
+   {
+    "beat": 6.5,
+    "note": "F4"
+   },
+   {
+    "beat": 7,
+    "note": "G4"
+   },
+   {
+    "beat": 8,
+    "note": "A4"
+   },
+   {
+    "beat": 9,
+    "note": "F4"
+   },
+   {
+    "beat": 10.5,
+    "note": "F4"
+   },
+   {
+    "beat": 11,
+    "note": "A4"
+   },
+   {
+    "beat": 12,
+    "note": "C5"
+   },
+   {
+    "beat": 13,
+    "note": "D5"
+   },
+   {
+    "beat": 16,
+    "note": "D5"
+   },
+   {
+    "beat": 17,
+    "note": "C5"
+   },
+   {
+    "beat": 18.5,
+    "note": "A4"
+   },
+   {
+    "beat": 19,
+    "note": "A5"
+   },
+   {
+    "beat": 20,
+    "note": "F4"
+   },
+   {
+    "beat": 21,
+    "note": "G4"
+   },
+   {
+    "beat": 22.5,
+    "note": "F4"
+   },
+   {
+    "beat": 23,
+    "note": "G4"
+   },
+   {
+    "beat": 24,
+    "note": "A4"
+   },
+   {
+    "beat": 25,
+    "note": "F4"
+   },
+   {
+    "beat": 26.5,
+    "note": "D4"
+   },
+   {
+    "beat": 27,
+    "note": "D5"
+   },
+   {
+    "beat": 28,
+    "note": "C4"
+   },
+   {
+    "beat": 29,
+    "note": "F4"
+   }
+  ]
+ }
+}

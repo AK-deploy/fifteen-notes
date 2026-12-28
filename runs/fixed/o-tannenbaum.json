@@ -1,0 +1,154 @@
+{
+ "tune": "o-tannenbaum",
+ "version": "fixed",
+ "model": "gemma4:e4b",
+ "traceId": "59c4975ee6414246b975ce4747d12cfd",
+ "stop": "finished",
+ "message": "Play \"O Tannenbaum\" slowly and sweetly.",
+ "seconds": 1.736,
+ "usage": {
+  "input": 835,
+  "output": 65,
+  "calls": 2,
+  "tools": 2
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 384,
+  "shift": 5,
+  "kept": 31,
+  "of": 31,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 16,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G4"
+   },
+   {
+    "beat": 0.5,
+    "note": "C5"
+   },
+   {
+    "beat": 1.25,
+    "note": "C5"
+   },
+   {
+    "beat": 1.5,
+    "note": "C4"
+   },
+   {
+    "beat": 2.5,
+    "note": "D5"
+   },
+   {
+    "beat": 3.5,
+    "note": "E5"
+   },
+   {
+    "beat": 4.25,
+    "note": "E5"
+   },
+   {
+    "beat": 4.5,
+    "note": "E4"
+   },
+   {
+    "beat": 6,
+    "note": "E5"
+   },
+   {
+    "beat": 6.5,
+    "note": "D5"
+   },
+   {
+    "beat": 7,
+    "note": "E5"
+   },
+   {
+    "beat": 7.5,
+    "note": "F5"
+   },
+   {
+    "beat": 8.5,
+    "note": "B4"
+   },
+   {
+    "beat": 9.5,
+    "note": "D5"
+   },
+   {
+    "beat": 10.5,
+    "note": "C5"
+   },
+   {
+    "beat": 12,
+    "note": "G5"
+   },
+   {
+    "beat": 12.5,
+    "note": "G5"
+   },
+   {
+    "beat": 13,
+    "note": "E5"
+   },
+   {
+    "beat": 13.5,
+    "note": "A5"
+   },
+   {
+    "beat": 15,
+    "note": "G5"
+   },
+   {
+    "beat": 15.5,
+    "note": "G5"
+   },
+   {
+    "beat": 16,
+    "note": "F5"
+   },
+   {
+    "beat": 16.5,
+    "note": "F5"
+   },
+   {
+    "beat": 18,
+    "note": "F5"
+   },
+   {
+    "beat": 18.5,
+    "note": "F5"
+   },
+   {
+    "beat": 19,
+    "note": "D5"
+   },
+   {
+    "beat": 19.5,
+    "note": "G5"
+   },
+   {
+    "beat": 21,
+    "note": "F5"
+   },
+   {
+    "beat": 21.5,
+    "note": "F5"
+   },
+   {
+    "beat": 22,
+    "note": "E5"
+   },
+   {
+    "beat": 22.5,
+    "note": "E5"
+   }
+  ]
+ }
+}

@@ -39,3 +39,22 @@ test('one second of trace is one millimetre of card', () => {
   assert.equal(s.mm, 90); assert.equal(s.holes.filter((h) => h.mm === 0).length, 3); assert.equal(s.holes.filter((h) => h.mm === 84).length, 2);
 });
 test('grade needs both: it plays and it is still the tune', () => { const t = tune('twinkle'); assert.ok(grade(t, { mmPerBeat: 8, holes: t.notes }).good); assert.ok(!grade(t, { mmPerBeat: 8, holes: t.notes.slice(0, 20) }).good); });
+
+test('the third version leaves notes that already play alone', async () => {
+  const v = await import('../agent/versions/fixed-again.mjs');
+  const fits = { tune: tune('frere-jacques') }; v.prepare(fits);
+  assert.deepEqual(Object.keys(v.tools(fits)), ['finish']);
+  const state = { tune: tune('auld-lang-syne') }; v.prepare(state);
+  const before = JSON.stringify(state.strip.holes[0]);
+  assert.deepEqual(v.tools(state).change_notes.run({ changes: [{ beat: state.strip.holes[0].beat, note: 'B5' }] }).left_alone, [state.strip.holes[0].beat]);
+  assert.equal(JSON.stringify(state.strip.holes[0]), before);
+});
+
+test('the prompt never names a tool that is not offered', async () => {
+  const v = await import('../agent/versions/final.mjs');
+  for (const t of TUNES) {
+    const state = { tune: t }; v.prepare(state);
+    const offered = Object.keys(v.tools(state)), said = v.system(state);
+    for (const n of ['change_notes', 'finish', 'arrange', 'read_tune', 'punch_strip', 'check_strip']) if (said.includes(n)) assert.ok(offered.includes(n), `${t.id}: ${n}`);
+  }
+});

@@ -1,0 +1,214 @@
+{
+ "tune": "silent-night",
+ "version": "final",
+ "model": "gemma4:e4b",
+ "traceId": "d9c82c4d88da435c9590390929b60ad0",
+ "stop": "finished",
+ "message": "Turn the crank slowly.",
+ "seconds": 2.974,
+ "usage": {
+  "input": 145,
+  "output": 21,
+  "calls": 1,
+  "tools": 1
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 420,
+  "shift": -2,
+  "kept": 46,
+  "of": 46,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 12,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G4"
+   },
+   {
+    "beat": 0.75,
+    "note": "A4"
+   },
+   {
+    "beat": 1,
+    "note": "G4"
+   },
+   {
+    "beat": 1.5,
+    "note": "E4"
+   },
+   {
+    "beat": 3,
+    "note": "G4"
+   },
+   {
+    "beat": 3.75,
+    "note": "A4"
+   },
+   {
+    "beat": 4,
+    "note": "G4"
+   },
+   {
+    "beat": 4.5,
+    "note": "E4"
+   },
+   {
+    "beat": 6,
+    "note": "D5"
+   },
+   {
+    "beat": 7,
+    "note": "D5"
+   },
+   {
+    "beat": 7.5,
+    "note": "B4"
+   },
+   {
+    "beat": 9,
+    "note": "C5"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 10.5,
+    "note": "G4"
+   },
+   {
+    "beat": 12,
+    "note": "A4"
+   },
+   {
+    "beat": 13,
+    "note": "A4"
+   },
+   {
+    "beat": 13.5,
+    "note": "C5"
+   },
+   {
+    "beat": 14.25,
+    "note": "B4"
+   },
+   {
+    "beat": 14.5,
+    "note": "A4"
+   },
+   {
+    "beat": 15,
+    "note": "G4"
+   },
+   {
+    "beat": 15.75,
+    "note": "A4"
+   },
+   {
+    "beat": 16,
+    "note": "G4"
+   },
+   {
+    "beat": 16.5,
+    "note": "E4"
+   },
+   {
+    "beat": 18,
+    "note": "A4"
+   },
+   {
+    "beat": 19,
+    "note": "A4"
+   },
+   {
+    "beat": 19.5,
+    "note": "C5"
+   },
+   {
+    "beat": 20.25,
+    "note": "B4"
+   },
+   {
+    "beat": 20.5,
+    "note": "A4"
+   },
+   {
+    "beat": 21,
+    "note": "G4"
+   },
+   {
+    "beat": 21.75,
+    "note": "A4"
+   },
+   {
+    "beat": 22,
+    "note": "G4"
+   },
+   {
+    "beat": 22.5,
+    "note": "E4"
+   },
+   {
+    "beat": 24,
+    "note": "D5"
+   },
+   {
+    "beat": 25,
+    "note": "D5"
+   },
+   {
+    "beat": 25.5,
+    "note": "F5"
+   },
+   {
+    "beat": 26.25,
+    "note": "D5"
+   },
+   {
+    "beat": 26.5,
+    "note": "B4"
+   },
+   {
+    "beat": 27,
+    "note": "C5"
+   },
+   {
+    "beat": 28.5,
+    "note": "E5"
+   },
+   {
+    "beat": 30,
+    "note": "C5"
+   },
+   {
+    "beat": 30.75,
+    "note": "G4"
+   },
+   {
+    "beat": 31,
+    "note": "E4"
+   },
+   {
+    "beat": 31.5,
+    "note": "G4"
+   },
+   {
+    "beat": 32.25,
+    "note": "F4"
+   },
+   {
+    "beat": 32.5,
+    "note": "D4"
+   },
+   {
+    "beat": 33,
+    "note": "C4"
+   }
+  ]
+ }
+}

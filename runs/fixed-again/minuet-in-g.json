@@ -1,0 +1,158 @@
+{
+ "tune": "minuet-in-g",
+ "version": "fixed-again",
+ "model": "gemma4:e4b",
+ "traceId": "bcf003c8ed7741149fa87d173e1aa078",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 1.222,
+ "usage": {
+  "input": 415,
+  "output": 32,
+  "calls": 2,
+  "tools": 1
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 192,
+  "shift": 5,
+  "kept": 32,
+  "of": 32,
+  "share": 1
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "G5"
+   },
+   {
+    "beat": 1,
+    "note": "C5"
+   },
+   {
+    "beat": 1.5,
+    "note": "D5"
+   },
+   {
+    "beat": 2,
+    "note": "E5"
+   },
+   {
+    "beat": 2.5,
+    "note": "F5"
+   },
+   {
+    "beat": 3,
+    "note": "G5"
+   },
+   {
+    "beat": 4,
+    "note": "C5"
+   },
+   {
+    "beat": 5,
+    "note": "C5"
+   },
+   {
+    "beat": 6,
+    "note": "A5"
+   },
+   {
+    "beat": 7,
+    "note": "F5"
+   },
+   {
+    "beat": 7.5,
+    "note": "G5"
+   },
+   {
+    "beat": 8,
+    "note": "A5"
+   },
+   {
+    "beat": 8.5,
+    "note": "B5"
+   },
+   {
+    "beat": 9,
+    "note": "C6"
+   },
+   {
+    "beat": 10,
+    "note": "C5"
+   },
+   {
+    "beat": 11,
+    "note": "C5"
+   },
+   {
+    "beat": 12,
+    "note": "F5"
+   },
+   {
+    "beat": 13,
+    "note": "G5"
+   },
+   {
+    "beat": 13.5,
+    "note": "F5"
+   },
+   {
+    "beat": 14,
+    "note": "E5"
+   },
+   {
+    "beat": 14.5,
+    "note": "D5"
+   },
+   {
+    "beat": 15,
+    "note": "E5"
+   },
+   {
+    "beat": 16,
+    "note": "F5"
+   },
+   {
+    "beat": 16.5,
+    "note": "E5"
+   },
+   {
+    "beat": 17,
+    "note": "D5"
+   },
+   {
+    "beat": 17.5,
+    "note": "C5"
+   },
+   {
+    "beat": 18,
+    "note": "B4"
+   },
+   {
+    "beat": 19,
+    "note": "C5"
+   },
+   {
+    "beat": 19.5,
+    "note": "D5"
+   },
+   {
+    "beat": 20,
+    "note": "E5"
+   },
+   {
+    "beat": 20.5,
+    "note": "C5"
+   },
+   {
+    "beat": 21,
+    "note": "D5"
+   }
+  ]
+ }
+}
