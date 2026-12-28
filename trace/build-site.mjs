@@ -29,10 +29,12 @@ function traceSide(t, run) {
   const at = (sec) => +(sec - root.start).toFixed(1);
   const chats = spans.filter((x) => x.op === 'gen_ai.chat'), tools = spans.filter((x) => x.op === 'gen_ai.execute_tool');
   const labels = [];
-  let lastTool = -99, lastChat = -99;
-  for (const c of chats) if (at(c.start) - lastChat > 8.5) { labels.push({ mm: at(c.start), low: true, text: `${Math.round(c.end - c.start)} s` }); lastChat = at(c.start); }
+  const wide = (text) => text.length * 1.42 + 1.6; // mm a printed word takes up
+  let free = -99;
+  for (const c of chats) { const mm = at(c.start), text = `${Math.round(c.end - c.start)} s`; if (mm < free) continue; labels.push({ mm, low: true, text }); free = mm + wide(text); }
   for (const c of chats) if (c.finish === 'length') labels.push({ mm: at(c.end), text: 'cut off', bad: true });
-  for (const x of tools) { if (at(x.start) - lastTool < 11) continue; labels.push({ mm: at(x.start), text: WORDS[x.tool] || x.tool, bad: x.failed }); lastTool = at(x.start); }
+  free = -99;
+  for (const x of tools) { const mm = at(x.start) + (x.tool === 'finish' && !x.failed ? 2 : 0), text = WORDS[x.tool] || x.tool; if (mm < free) continue; labels.push({ mm, text, bad: x.failed }); free = mm + wide(text); }
   const tok = run.usage.input + run.usage.output;
   return { grid: 10, length: Math.max(60, s.mm + 24), title: `${t.title}: trace`, holes: s.holes.map((h) => ({ mm: h.mm, tooth: toothOf(h.note), id: h.span })), labels,
     waits: chats.map((c) => ({ from: at(c.start) + 7, to: at(c.end) })), say: `${Math.round(root.end - root.start)} s, ${n(tok)} tokens${run.stop === 'finished' ? '' : ', nothing handed over'}` };

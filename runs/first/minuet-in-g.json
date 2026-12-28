@@ -1,0 +1,158 @@
+{
+ "tune": "minuet-in-g",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "ba77215293c84fae8cb5f35b0147378d",
+ "stop": "finished",
+ "message": "G4",
+ "seconds": 68.854,
+ "usage": {
+  "input": 3665,
+  "output": 2544,
+  "calls": 4,
+  "tools": 4
+ },
+ "grade": {
+  "good": true,
+  "playable": true,
+  "problems": [],
+  "length": 234,
+  "shift": 0,
+  "kept": 30,
+  "of": 32,
+  "share": 0.9375
+ },
+ "strip": {
+  "mmPerBeat": 10,
+  "holes": [
+   {
+    "beat": 0,
+    "note": "D5"
+   },
+   {
+    "beat": 1,
+    "note": "G4"
+   },
+   {
+    "beat": 1.5,
+    "note": "A4"
+   },
+   {
+    "beat": 2,
+    "note": "B4"
+   },
+   {
+    "beat": 2.5,
+    "note": "C5"
+   },
+   {
+    "beat": 3,
+    "note": "D5"
+   },
+   {
+    "beat": 4,
+    "note": "G4"
+   },
+   {
+    "beat": 5,
+    "note": "G4"
+   },
+   {
+    "beat": 6,
+    "note": "E5"
+   },
+   {
+    "beat": 7,
+    "note": "C5"
+   },
+   {
+    "beat": 7.5,
+    "note": "D5"
+   },
+   {
+    "beat": 8,
+    "note": "E5"
+   },
+   {
+    "beat": 8.5,
+    "note": "F5"
+   },
+   {
+    "beat": 9,
+    "note": "G5"
+   },
+   {
+    "beat": 10,
+    "note": "G4"
+   },
+   {
+    "beat": 11,
+    "note": "G4"
+   },
+   {
+    "beat": 12,
+    "note": "C5"
+   },
+   {
+    "beat": 13,
+    "note": "D5"
+   },
+   {
+    "beat": 13.5,
+    "note": "C5"
+   },
+   {
+    "beat": 14,
+    "note": "B4"
+   },
+   {
+    "beat": 14.5,
+    "note": "A4"
+   },
+   {
+    "beat": 15,
+    "note": "B4"
+   },
+   {
+    "beat": 16,
+    "note": "C5"
+   },
+   {
+    "beat": 16.5,
+    "note": "B4"
+   },
+   {
+    "beat": 17,
+    "note": "A4"
+   },
+   {
+    "beat": 17.5,
+    "note": "G4"
+   },
+   {
+    "beat": 18,
+    "note": "F4"
+   },
+   {
+    "beat": 19,
+    "note": "G4"
+   },
+   {
+    "beat": 19.5,
+    "note": "A4"
+   },
+   {
+    "beat": 20,
+    "note": "B4"
+   },
+   {
+    "beat": 20.5,
+    "note": "G4"
+   },
+   {
+    "beat": 21,
+    "note": "A4"
+   }
+  ]
+ }
+}

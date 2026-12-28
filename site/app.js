@@ -22,7 +22,7 @@
     const dt = Math.min(.05, (now - last) / 1000 || 0); last = now;
     for (const [k, v] of rings) v > 2 ? rings.delete(k) : rings.set(k, v + dt);
     if (s.run) advance(speed() * dt);
-    const o = draw(g, W, H, strip(), s.pos, rings, s.turn, { cx: W * (W > H * 1.6 ? .42 : .3) }); scale = o.k;
+    const o = draw(g, W, H, strip(), s.pos, rings, s.turn, { cx: W * (W > H * 1.6 ? .42 : .3), scale: Math.min(H / 62, 9 * Math.min(devicePixelRatio || 1, 2)) }); scale = o.k;
     requestAnimationFrame(frame);
   }
   function stop() { s.run = false; paint(); }

@@ -1,3 +1,8 @@
 GOOD amazing-grace     kept  97%  problems  0  calls 6  in 7449  out 4175  84s  finished  7e63f195e02a4715843041b2c00e3dfe
  --  frere-jacques     kept   9%  problems  0  calls 3  in 1731  out 1787  43s  finished  833978ba2eb7461c93876c79578d5ff4
  --  brahms-lullaby    kept  10%  problems  0  calls 3  in 1723  out 1474  41s  finished  a2fbe753352040739b05faf822ca3557
+ --  silent-night      kept   0%  problems  1  calls 2  in 1383  out 3433  103s  talked instead  314a44b543d24b3c8beacba4c2bc40dc
+GOOD scarborough-fair  kept 100%  problems  0  calls 4  in 2728  out 1848  54s  finished  fc97cb7a02af4797a09543d8aa17ed66
+ --  korobeiniki       kept  11%  problems  0  calls 3  in 1785  out 2337  71s  finished  882fa41291c5496195c1d96a5a3aad7b
+GOOD minuet-in-g       kept  94%  problems  0  calls 4  in 3665  out 2544  69s  finished  ba77215293c84fae8cb5f35b0147378d
+ --  o-tannenbaum      kept   6%  problems  0  calls 5  in 4127  out 5435  137s  finished  15403c3d11a7458e8afe75de1c9d1f98

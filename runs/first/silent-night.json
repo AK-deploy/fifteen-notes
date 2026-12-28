@@ -1,0 +1,31 @@
+{
+ "tune": "silent-night",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "314a44b543d24b3c8beacba4c2bc40dc",
+ "stop": "talked instead",
+ "message": "",
+ "seconds": 103.269,
+ "usage": {
+  "input": 1383,
+  "output": 3433,
+  "calls": 2,
+  "tools": 1
+ },
+ "grade": {
+  "good": false,
+  "playable": false,
+  "problems": [
+   "no holes punched"
+  ],
+  "length": 24,
+  "shift": 0,
+  "kept": 0,
+  "of": 46,
+  "share": 0
+ },
+ "strip": {
+  "mmPerBeat": 8,
+  "holes": []
+ }
+}

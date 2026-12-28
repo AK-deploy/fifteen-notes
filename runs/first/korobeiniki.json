@@ -1,0 +1,102 @@
+{
+ "tune": "korobeiniki",
+ "version": "first",
+ "model": "gemma4:e4b",
+ "traceId": "882fa41291c5496195c1d96a5a3aad7b",
+ "stop": "finished",
+ "message": "F4",
+ "seconds": 70.742,
+ "usage": {
+  "input": 1785,
+  "output": 2337,
+  "calls": 3,
+  "tools": 3
+ },
+ "grade": {
+  "good": false,
+  "playable": true,
+  "problems": [],
+  "length": 312,
+  "shift": -2,
+  "kept": 4,
+  "of": 37,
+  "share": 0.10810810810810811
+ },
+ "strip": {
+  "mmPerBeat": 16,
+  "holes": [
+   {
+    "beat": 1,
+    "note": "C4"
+   },
+   {
+    "beat": 2,
+    "note": "C4"
+   },
+   {
+    "beat": 3,
+    "note": "G4"
+   },
+   {
+    "beat": 4,
+    "note": "G4"
+   },
+   {
+    "beat": 5,
+    "note": "A4"
+   },
+   {
+    "beat": 6,
+    "note": "A4"
+   },
+   {
+    "beat": 7,
+    "note": "G4"
+   },
+   {
+    "beat": 8,
+    "note": "F4"
+   },
+   {
+    "beat": 9,
+    "note": "E4"
+   },
+   {
+    "beat": 10,
+    "note": "D4"
+   },
+   {
+    "beat": 11,
+    "note": "C4"
+   },
+   {
+    "beat": 12,
+    "note": "C4"
+   },
+   {
+    "beat": 13,
+    "note": "G4"
+   },
+   {
+    "beat": 14,
+    "note": "G4"
+   },
+   {
+    "beat": 15,
+    "note": "A4"
+   },
+   {
+    "beat": 16,
+    "note": "A4"
+   },
+   {
+    "beat": 17,
+    "note": "G4"
+   },
+   {
+    "beat": 18,
+    "note": "F4"
+   }
+  ]
+ }
+}

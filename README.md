@@ -24,12 +24,12 @@ The compiler is [`trace/strip.mjs`](trace/strip.mjs). It reads spans exported fr
 
 `gemma4:e4b` on a laptop, through Ollama. A strip counts when it was handed over, nothing jams, and at least 80% of the tune's notes are kept. The 80% was set before the first run. "Handed over" was added after the second version, and it only made the count lower.
 
-| Version | Good, 8 working tunes | Good, held tunes run | Model calls, working tunes | Tokens, working tunes |
+| Version | Good, 8 working tunes | Good, 8 held tunes | Model calls | Tokens |
 |---|---|---|---|---|
-| first | 1 of 8 | 1 of 3 | 35 | 74,804 |
-| fixed | 7 of 8 | 6 of 8 | 30 | 22,333 |
-| fixed-again | 6 of 8 | 3 of 8 | 20 | 14,523 |
-| **final** | 8 of 8 | 8 of 8 | 19 | 14,425 |
+| first | 1 of 8 | 3 of 8 | 65 | 122,428 |
+| fixed | 7 of 8 | 6 of 8 | 64 | 42,797 |
+| fixed-again | 6 of 8 | 3 of 8 | 36 | 19,824 |
+| **final** | 8 of 8 | 8 of 8 | 30 | 18,069 |
 
 What each round showed:
 
@@ -41,7 +41,6 @@ What each round showed:
 ## Limits
 
 - Only the 8 working tunes shaped the first round of changes. The held tunes' runs were seen after that, so they are no longer a blind test.
-- The first version was run on 3 of the 8 held tunes, not all.
 - After round 2, most of the work is code. A plain rule with no model (always take the first tooth offered) also passes all 16: `node agent/no-model.mjs`. The model picks teeth; it is no longer needed for the bar.
 - "Kept" counts notes that sit at the right beat with the right pitch name, in any octave. It is not a test of beauty.
 - The 15 white keys and the 41 mm × 480 mm card are from listings for 15-note movements. The 8 mm gap before a tooth can sound again is from a guide for a 30-note box. No strip here has been tried on a real box.
